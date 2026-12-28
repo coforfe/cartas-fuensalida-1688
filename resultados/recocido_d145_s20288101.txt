@@ -1,0 +1,75 @@
+# semilla 20288101; coste 491.5; grupos con más de un valor: 32 de 133; anclas 0
+430=to 828=cante 577=ah 382=· 508=av 315=erc 911=edi 85=do 4=la 657=de 449=re 489=c
+563=· 529=ha 396=alos 727=i 911=mpe 305=· 763=ri 666=al 393=es 190=· 683=se 876=·
+511=of 86=re 932=ced 519=· 10=· 536=eciro 666=s 131=hub 825=ier 119=ai 21=se 4=ch
+281=omej 171=orq 133=uedan 138=doen 4=la 734=al 157=ter 382=· 489=n 639=· 563=ativa 305=·
+453=· 708=· 4=quepr 512=opuso 768=elpri 25=n 784=ci 212=pee 594=ugen 226=io 769=queen 453=·
+202=subo 382=· 10=· 304=rd 769=in 958=arl 751=ee 652=nte 812=· 646=ram 834=· 129=en
+843=teene 382=· 318=step 185=unt 586=· 449=oal 512=a 586=· 639=· 306=rbit 273=riod 570=el
+739=duque 708=· 424=de 485=s 453=· 455=aboya 218=pe 598=roya 812=· 519=· 813=qu 549=eh
+734=av 519=· 996=eis 185=dad 610=o 570=este 434=pas 610=o 834=· 11=por 217=las 489=c
+739=onsid 708=· 252=erac 226=io 162=nesqu 473=eexpr 877=esai 10=· 812=· 442=sp 834=· 719=roc
+132=ura 926=re 281=issi 730=n 644=po 426=ne 746=· 524=re 432=nc 639=· 477=on 768=ti
+382=· 561=ng 10=· 305=· 563=enc 477=ia 382=· 371=· 415=la 750=conf 947=ian 649=za
+549=de 834=· 570=el 652=duque 273=nimov 815=er 319=des 666=conf 477=ia 371=nzaen 415=la 750=strop
+639=· 473=as 608=impe 42=rial 393=es 190=· 483=ma 873=nt 488=en 689=erelp 669=unto 424=de
+519=l 473=as 233=mia 305=· 666=s 679=enl 493=asmar 335=c 07=ha 708=· 26=sq 669=ueh
+392=ic 699=ie 834=· 449=re 679=n 382=· 493=losac 335=c 727=i 947=de 659=ntes 708=·
+876=· 580=yl 563=· 953=ami 33=smaab 305=· 815=er 888=tur 306=ad 519=· 563=· 405=e
+498=la 512=a 768=lter 25=n 697=ativ 763=ac 371=· 812=· 519=· 148=o 190=· 12=molo
+222=fiode 519=· 382=· 10=· 305=vue 746=· 873=strap 413=rude 321=ncia 666=s 458=inma 719=nif
+638=es 12=tare 882=staor 570=de 730=n
+## repetidos
+  382	·×8
+! 519	·×6, l×1
+! 305	·×5, vue×1
+! 563	·×3, ativa×1, enc×1
+! 666	s×3, al×1, conf×1
+  10	·×5
+  708	·×5
+  834	·×5
+! 4	la×2, ch×1, quepr×1
+  639	·×4
+  812	·×4
+! 570	el×2, este×1, de×1
+! 449	re×2, oal×1
+! 489	c×2, n×1
+  190	·×3
+  453	·×3
+! 512	a×2, opuso×1
+! 768	elpri×1, ti×1, lter×1
+! 473	as×2, eexpr×1
+! 477	ia×2, on×1
+! 371	·×2, nzaen×1
+! 911	edi×1, mpe×1
+  727	i×2
+! 763	ri×1, ac×1
+  393	es×2
+  876	·×2
+! 281	omej×1, issi×1
+! 734	al×1, av×1
+  25	n×2
+  226	io×2
+! 769	queen×1, in×1
+! 652	nte×1, duque×1
+! 185	unt×1, dad×1
+  586	·×2
+! 306	rbit×1, ad×1
+! 273	riod×1, nimov×1
+! 739	duque×1, onsid×1
+  424	de×2
+! 549	eh×1, de×1
+  610	o×2
+! 719	roc×1, nif×1
+  730	n×2
+  746	·×2
+  415	la×2
+! 750	conf×1, strop×1
+! 947	ian×1, de×1
+  815	er×2
+! 873	nt×1, strap×1
+! 669	unto×1, ueh×1
+! 679	enl×1, n×1
+! 493	asmar×1, losac×1
+  335	c×2
+! 12	molo×1, tare×1

@@ -1,0 +1,75 @@
+# semilla 20288102; coste 488.0; grupos con más de un valor: 31 de 133; anclas 0
+430=toc 828=an 577=tea 382=· 508=haver 315=cedi 911=do 85=lade 4=· 657=rec 449=ha 489=·
+563=al 529=osim 396=per 727=i 911=ale 305=· 763=s 666=· 393=seofr 190=· 683=ec 876=e
+511=deci 86=ro 932=sh 519=· 10=· 536=ubi 666=· 131=era 825=is 119=echom 21=ejo 4=·
+281=r 171=que 133=dan 138=do 4=· 734=enla 157=alte 382=· 489=· 639=rn 563=ati 305=·
+453=vaque 708=pro 4=· 512=pu 768=· 25=soe 784=lpr 212=inci 594=pe 226=e 769=ug 453=e
+202=nio 382=· 10=· 304=que 769=ens 958=ub 751=ord 652=ina 812=· 646=rleen 834=· 129=tera
+843=men 382=· 318=· 185=te 586=enes 449=te 512=pu 586=ntoal 639=arb 306=it 273=r 570=·
+739=· 708=· 424=iodel 485=duqu 453=e 455=des 218=aboy 598=aper 812=· 519=· 813=oyaqu 549=ehav
+734=eisda 519=· 996=does 185=te 610=paso 570=· 434=po 610=rl 834=· 11=asco 217=ns 489=·
+739=· 708=· 252=id 226=e 162=ra 473=· 877=cion 10=es 812=que 442=expr 834=· 719=es
+132=ai 926=sp 281=r 730=ocur 644=arei 426=ss 746=inp 524=on 432=ere 639=nc 477=on 768=·
+382=tinge 561=ncial 10=· 305=· 563=ac 477=on 382=· 371=fi 415=an 750=za 947=deeld 649=uqu
+549=enimo 834=· 570=· 652=ve 273=r 815=de 319=sc 666=· 477=on 371=fi 415=an 750=za
+639=enlas 473=· 608=trop 42=as 393=imp 190=· 483=er 873=ia 488=lesma 689=ntene 669=· 424=r
+519=· 473=elp 233=untod 305=· 666=· 679=el 493=asmi 335=· 07=asen 708=· 26=las 669=·
+392=ma 699=rc 834=· 449=ha 679=sque 382=· 493=h 335=· 727=i 947=ci 659=er 708=·
+876=e 580=nlos 563=ac 953=ciden 33=tesy 305=· 815=lam 888=is 306=maa 519=· 563=be 405=rtur
+498=ade 512=laa 768=· 25=lt 697=ern 763=at 371=ivac 812=· 519=· 148=omo 190=· 12=lofio
+222=devu 519=· 382=· 10=es 305=· 746=tr 873=apru 413=denc 321=iasin 666=· 458=manif 719=es
+638=tar 12=es 882=tao 570=· 730=rden
+## repetidos
+! 382	·×7, tinge×1
+  519	·×7
+  305	·×6
+! 563	ac×2, al×1, ati×1, be×1
+  666	·×5
+! 10	·×3, es×2
+! 708	·×4, pro×1
+  834	·×5
+  4	·×4
+! 639	rn×1, arb×1, nc×1, enlas×1
+! 812	·×3, que×1
+  570	·×4
+! 449	ha×2, te×1
+  489	·×3
+  190	·×3
+! 453	e×2, vaque×1
+! 512	pu×2, laa×1
+  768	·×3
+! 473	·×2, elp×1
+  477	on×3
+! 371	fi×2, ivac×1
+! 911	do×1, ale×1
+  727	i×2
+! 763	s×1, at×1
+! 393	seofr×1, imp×1
+  876	e×2
+  281	r×2
+! 734	enla×1, eisda×1
+! 25	soe×1, lt×1
+  226	e×2
+! 769	ug×1, ens×1
+! 652	ina×1, ve×1
+  185	te×2
+! 586	enes×1, ntoal×1
+! 306	it×1, maa×1
+  273	r×2
+  739	·×2
+! 424	iodel×1, r×1
+! 549	ehav×1, enimo×1
+! 610	paso×1, rl×1
+  719	es×2
+! 730	ocur×1, rden×1
+! 746	inp×1, tr×1
+  415	an×2
+  750	za×2
+! 947	deeld×1, ci×1
+! 815	de×1, lam×1
+! 873	ia×1, apru×1
+  669	·×2
+! 679	el×1, sque×1
+! 493	asmi×1, h×1
+  335	·×2
+! 12	lofio×1, es×1

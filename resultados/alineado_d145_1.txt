@@ -1,0 +1,156 @@
+# coste 28; 233 grupos; 483 letras; anclas 4
+## grupo a grupo
+430=to 828=ca 577=nt 382=ea 508=ha 315=ve 911=rc 85=ed 4=id 657=ol 449=ad 489=er
+563=ec 529=ha 396=al 727=os 911=im 305=pe 763=ri 666=al 393=es 190=se 683=of 876=re
+511=ce 86=de 932=ci 519=ro 10=sh 536=ub 666=ie 131=ra 825=is 119=ec 21=ho 4=me
+281=jo 171=rq 133=ue 138=da 4=nd 734=oe 157=nl 382=aa 489=lt 639=er 563=na 305=ti
+453=va 708=qu 4=ep 512=ro 768=pu 25=so 784=el 212=pr 594=in 226=ci 769=pe 453=eu
+202=ge 382=ni 10=oq 304=ue 769=en 958=su 751=bo 652=rd 812=in 646=ar 834=le 129=en
+843=te 382=ra 318=me 185=nt 586=ee 449=ne 512=st 586=ep 639=un 306=to 273=al 570=ar
+739=bi 708=tr 424=io 485=de 453=ld 455=uq 218=ue 598=de 812=sa 519=bo 813=ya 549=pe
+734=ro 519=ya 996=qu 185=eh 610=av 570=ei 434=sd 610=ad 834=oe 11=st 217=ep 489=as
+739=op 708=or 252=la 226=sc 162=on 473=si 877=de 10=ra 812=ci 442=on 834=es 719=qu
+132=ee 926=xp 281=re 730=sa 644=is 426=pr 746=ocur 524=areis 432=sinpo 639=neren 477=con 768=t
+382=in 561=ge 10=nc 305=ia 563=la 477=con 382=· 371=fi 415=an 750=za 947=d 649=ee
+549=ld 834=uq 570=ue 652=ni 273=mo 815=ve 319=rd 666=es 477=con 371=fi 415=an 750=za
+639=en 473=la 608=st 42=ro 393=pa 190=si 483=mp 873=er 488=ia 689=le 669=sm 424=an
+519=te 473=ne 233=re 305=lp 666=un 679=to 493=de 335=la 07=sm 708=ia 26=se 669=nl
+392=as 699=ma 834=rc 449=ha 679=sq 382=ue 493=hi 335=ci 727=er 947=en 659=lo 708=sa
+876=cc 580=id 563=en 953=te 33=sy 305=la 815=mi 888=sm 306=aa 519=be 563=rt 405=ur
+498=ad 512=el 768=aal 25=terna 697=tivac 763=omolo 371=fi 812=· 519=o 148=de 190=vu 12=es
+222=tr 519=ap 382=ru 10=de 305=nc 746=ia 873=si 413=nm 321=an 666=if 458=es 719=ta
+638=re 12=st 882=ao 570=rd 730=en
+## valores por grupo (los que salen distintos, marcados !)
+! 382	ea×1, aa×1, ni×1, ra×1, in×1, ·×1, ue×1, ru×1
+! 519	ro×1, bo×1, ya×1, te×1, be×1, o×1, ap×1
+! 305	pe×1, ti×1, ia×1, lp×1, la×1, nc×1
+! 10	sh×1, oq×1, ra×1, nc×1, de×1
+! 563	ec×1, na×1, la×1, en×1, rt×1
+! 666	al×1, ie×1, es×1, un×1, if×1
+! 708	qu×1, tr×1, or×1, ia×1, sa×1
+! 834	le×1, oe×1, es×1, uq×1, rc×1
+! 4	id×1, me×1, nd×1, ep×1
+! 570	ar×1, ei×1, ue×1, rd×1
+! 639	er×1, un×1, neren×1, en×1
+! 812	in×1, sa×1, ci×1, ·×1
+! 190	se×1, si×1, vu×1
+  371	fi×3
+! 449	ad×1, ne×1, ha×1
+! 453	va×1, eu×1, ld×1
+! 473	si×1, la×1, ne×1
+  477	con×3
+! 489	er×1, lt×1, as×1
+! 512	ro×1, st×1, el×1
+! 768	pu×1, t×1, aal×1
+! 12	es×1, st×1
+! 185	nt×1, eh×1
+! 226	ci×1, sc×1
+! 25	so×1, terna×1
+! 273	al×1, mo×1
+! 281	jo×1, re×1
+! 306	to×1, aa×1
+! 335	la×1, ci×1
+! 393	es×1, pa×1
+  415	an×2
+! 424	io×1, an×1
+! 493	de×1, hi×1
+! 549	pe×1, ld×1
+! 586	ee×1, ep×1
+! 610	av×1, ad×1
+! 652	rd×1, ni×1
+! 669	sm×1, nl×1
+! 679	to×1, sq×1
+! 719	qu×1, ta×1
+! 727	os×1, er×1
+! 730	sa×1, en×1
+! 734	oe×1, ro×1
+! 739	bi×1, op×1
+! 746	ocur×1, ia×1
+  750	za×2
+! 763	ri×1, omolo×1
+! 769	pe×1, en×1
+! 815	ve×1, mi×1
+! 873	er×1, si×1
+! 876	re×1, cc×1
+! 911	rc×1, im×1
+! 947	d×1, en×1
+  07	sm×1
+  11	st×1
+  119	ec×1
+  129	en×1
+  131	ra×1
+  132	ee×1
+  133	ue×1
+  138	da×1
+  148	de×1
+  157	nl×1
+  162	on×1
+  171	rq×1
+  202	ge×1
+  21	ho×1
+  212	pr×1
+  217	ep×1
+  218	ue×1
+  222	tr×1
+  233	re×1
+  252	la×1
+  26	se×1
+  304	ue×1
+  315	ve×1
+  318	me×1
+  319	rd×1
+  321	an×1
+  33	sy×1
+  392	as×1
+  396	al×1
+  405	ur×1
+  413	nm×1
+  42	ro×1
+  426	pr×1
+  430	to×1
+  432	sinpo×1
+  434	sd×1
+  442	on×1
+  455	uq×1
+  458	es×1
+  483	mp×1
+  485	de×1
+  488	ia×1
+  498	ad×1
+  508	ha×1
+  511	ce×1
+  524	areis×1
+  529	ha×1
+  536	ub×1
+  561	ge×1
+  577	nt×1
+  580	id×1
+  594	in×1
+  598	de×1
+  608	st×1
+  638	re×1
+  644	is×1
+  646	ar×1
+  649	ee×1
+  657	ol×1
+  659	lo×1
+  683	of×1
+  689	le×1
+  697	tivac×1
+  699	ma×1
+  751	bo×1
+  784	el×1
+  813	ya×1
+  825	is×1
+  828	ca×1
+  843	te×1
+  85	ed×1
+  86	de×1
+  877	de×1
+  882	ao×1
+  888	sm×1
+  926	xp×1
+  932	ci×1
+  953	te×1
+  958	su×1
+  996	qu×1

@@ -1,0 +1,13 @@
+{
+ "prueba": 1,
+ "titulo": "La tabla v1 del sistema de tres cifras, sacada solo de D.145/D.146, sin cambios, en la carta apartada D.142 frente a su traducción D.143",
+ "fecha": "2026-12-28",
+ "tabla": "analisis/tabla_tres_cifras_v1.tsv (101 grupos, 3 nulos)",
+ "copia_D142": "dos lectores a ciegas y consenso (resultados/d142_consenso_v1.txt), hechos después de este sello",
+ "medida": "precisión = LCS(lectura, traducción D.143) / letras leídas; control: 1.000 tablas con los valores barajados entre los mismos grupos (semilla 20288201)",
+ "calibracion": {"positivo_D145_D146": 0.976, "barajadas_D146_max": 0.532, "negativo_D145_frente_a_D143": 0.646},
+ "P1": "precisión >= máximo de las 1.000 barajadas + 0,10",
+ "P2": "precisión >= 0,80",
+ "pasa_si": "P1 y P2",
+ "refuta": "si falla P1 o P2, la tabla v1 no lee el sistema fuera de la carta de la que salió (o D.143 no es la traducción de D.142)"
+}

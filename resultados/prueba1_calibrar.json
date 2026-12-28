@@ -1,0 +1,20 @@
+{
+ "fase": "calibrar",
+ "cubiertos": 0.695,
+ "positivo_D146": {
+  "leidas": 339,
+  "precision": 0.976,
+  "recuerdo": 0.685
+ },
+ "barajadas_D146": {
+  "precision_p99": 0.531,
+  "precision_max": 0.532,
+  "recuerdo_p99": 0.387,
+  "recuerdo_max": 0.387
+ },
+ "negativo_D143": {
+  "leidas": 339,
+  "precision": 0.646,
+  "recuerdo": 0.256
+ }
+}
