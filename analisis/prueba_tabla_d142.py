@@ -10,7 +10,7 @@ R = Path(sys.argv[1]); FASE = sys.argv[2]; SEED = 20288201
 TAB = {}
 for l in open(R / "analisis/tabla_tres_cifras_v1.tsv", encoding="utf-8"):
     if l[0] != "#": g, v, _ = l.rstrip("\n").split("\t"); TAB[g] = v
-def grupos(f): return [g.rstrip("?").split("|")[0] for l in open(R / "resultados" / f, encoding="utf-8") if l[0] == "r" for g in l.split()[1:]]
+def grupos(f): return [g.rstrip("?").split("|")[0] for l in open(R / "resultados" / f, encoding="utf-8") if l[0] in "rv" for g in l.split()[1:]]  # «v»: añadido al comprobar (D.142 tiene renglones v; D.145 no)
 def letras(f):
     T = open(R / "resultados" / f, encoding="utf-8").read()
     T = re.sub(r"#.*\n", "", T); T = re.sub(r"\{[^}]*\}", "", T); T = re.sub(r"[\[\]]", "", T)

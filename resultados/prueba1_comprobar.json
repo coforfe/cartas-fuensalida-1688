@@ -1,0 +1,17 @@
+{
+ "fase": "comprobar",
+ "grupos": 395,
+ "cubiertos": 0.228,
+ "lectura": "encecechaconhinalaavrdsmnsnichaosyenescanteponeralersyngenchaavcondovahilasmalnichaaoceporlardcedoenrocansmceerdierdeavenchacanzardenalissinrdsmcansyyachadeporlateavsmcanancanaohieisdaenerconfre",
+ "medida": {
+  "leidas": 194,
+  "precision": 0.804,
+  "recuerdo": 0.182
+ },
+ "barajadas": {
+  "precision_p99": 0.818,
+  "precision_max": 0.886,
+  "recuerdo_p99": 0.198,
+  "recuerdo_max": 0.211
+ }
+}

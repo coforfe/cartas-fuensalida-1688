@@ -41,3 +41,34 @@ deja sin tratar porque cree que no tiene traducción.
 - **Sistema (inferido):** sílabas con homófonos, códigos de palabra (como *imperial*), un signo de plural y nulos frecuentes.
   No es la clave K5 de Cyphersolver (306, que en K5 es *Saboya*, sale aquí donde no va *Saboya*).
 - Siguiente: cerrar la tabla con lo firme, sellar la predicción y probarla en D.142 frente a D.143.
+
+## Prueba 1 · La tabla v1 en la carta apartada D.142 (preparada el 2026-12-28)
+
+- **Scripts:** `analisis/cerrar_tabla_d145.py` (cierra la tabla v1 con `resultados/anclas_d145_5.tsv` y `resultados/alineado_d145_5.txt`),
+  `analisis/prueba_tabla_d142.py`
+- **Semilla:** 20288201
+- **Orden:** `python3 -I analisis/prueba_tabla_d142.py . calibrar`, y después `... comprobar`
+- **Resultados:** `resultados/prueba1_calibrar.json`, `resultados/prueba1_comprobar.json`
+- **Predicción sellada:** `resultados/prueba1_prediccion.json` (commit 5572c33; registrada en `resultados/PREDICCIONES_SELLADAS.tsv`, 0354578).
+  Entró en el mismo commit que el script y la tabla, no en uno propio; en ese momento no existía ninguna copia de D.142.
+
+**Antes de mirar.** Tabla v1: 101 grupos (3 nulos), sacada solo de D.145/D.146; cubre el 69,5 % de los grupos de D.145. Calibración:
+sobre su propio par, precisión 0,976 (optimista); tablas barajadas, 0,532 como mucho; leída contra una traducción equivocada (D.143),
+0,646 (contra un texto largo, cualquier castellano coincide bastante). P1: precisión en D.142 ≥ máximo de 1.000 barajadas + 0,10.
+P2: precisión ≥ 0,80. Pasa si se cumplen las dos.
+
+**Copia de D.142.** Dos lectores a ciegas (`resultados/d142_copia_A.txt`, `_B.txt`): 38 renglones y 395-396 grupos; los dos vieron que la
+página derecha de la imagen 15 lleva seis renglones (el encargo decía, por error, que estaba en blanco). Consenso mecánico
+(`analisis/consenso_copias.py`, regla fijada antes de leer nada): 395 grupos, 374 iguales sin duda, 19 con «?».
+La fecha de la cifra se lee «a 2 de Nov.re 1690» (lector B; NO VERIFICADO); la traducción D.143 dice 9 de noviembre.
+
+**Cambio en el script al comprobar.** `grupos()` solo leía renglones «r»; D.142 tiene también renglones «v». Se cambió `l[0] == "r"` por
+`l[0] in "rv"`, nada más (diferencia frente a `resultados/prueba1_al_registrar.py.txt`). La medida y los controles no cambian.
+
+**Resultado.** La tabla cubre el 22,8 % de los grupos de D.142 (40 de sus 199 números distintos); lee 194 letras. Precisión 0,804;
+barajadas: p99 0,818, máximo 0,886. **P1 no se cumple** (hacía falta 0,986); P2 sí, por poco (0,804 ≥ 0,80). **La prueba no pasa.**
+La lectura es una ristra sin sentido.
+
+**Límite.** La medida era floja: con una lectura corta frente a una traducción larga, cualquier tabla barajada coincide mucho (la
+calibración se hizo contra D.146, más corta, y no lo previó). Pero la causa de fondo es otra: este sistema tiene cientos de números
+y una carta de 233 grupos no repite bastantes. **Con una sola carta no se saca una tabla que lea otra.**
