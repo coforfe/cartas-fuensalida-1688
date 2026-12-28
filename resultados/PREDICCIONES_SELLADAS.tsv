@@ -1,0 +1,2 @@
+prueba	archivo	sha256	fecha	como
+1	resultados/prueba1_prediccion.json	30d503db632f1ee67c97e28d235eb9a0cf7053af85d3efd1d99122cc27fcabb0	2026-12-28	entró en el commit 5572c33 junto con el script, la tabla y la calibración (por error, no en un commit propio); ninguna copia de D.142 existía aún
