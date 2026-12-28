@@ -72,3 +72,16 @@ La lectura es una ristra sin sentido.
 **Límite.** La medida era floja: con una lectura corta frente a una traducción larga, cualquier tabla barajada coincide mucho (la
 calibración se hizo contra D.146, más corta, y no lo previó). Pero la causa de fondo es otra: este sistema tiene cientos de números
 y una carta de 233 grupos no repite bastantes. **Con una sola carta no se saca una tabla que lea otra.**
+
+## Búsqueda de más pares del sistema de tres cifras (2026-12-29)
+
+- **Catálogo de PARES, Archivo de Frías (unidades 3962130-3962195):** solo dos unidades se describen como cifradas: D.106-136
+  (3962172, 1688) y D.137-162 (3962173, 1690, la nuestra). El buscador general de PARES («cifradas Saboya», «cifradas Milán»,
+  «Fuensalida cifrada»…) no da otras de estos años con este destinatario.
+- **D.106-136, descargada (69 imágenes, `datos/raw/pares_3962172/`):** comprobado en las fotos que sus cartas cifradas usan el **sistema
+  principal** (números de una y dos cifras, pares de letras y signos con raya), no el de tres cifras. Cyphersolver ya la tiene en su ficha.
+- **Otras unidades de 1688-1690 miradas en el visor, sin descargar** (FRIAS,C.60, cartas al gobernador): en claro.
+- **Resultado:** no hemos encontrado ninguna otra carta de tres cifras con traducción en PARES. Con D.145 y D.142 (dos pares, 628 grupos,
+  más de 300 números distintos) y sin una tercera para probar, **el sistema de tres cifras no se puede leer con estos datos.**
+  D.139 y D.140 quedan sin leer. Podría haber más en el Archivo General de Simancas (Estado, Milán y Saboya, 1690), que no está
+  digitalizado en PARES (NO VERIFICADO).

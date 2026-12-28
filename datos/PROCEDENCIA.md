@@ -89,3 +89,23 @@
 | `raw/pares_3962173/063.jpg` | 371.151 | 1142 × 1685 | `5c5712e639c3cfb53caaf5dc3ccec0558524e9ab1a61fe46d167c454a6e2a4cd` |
 | `raw/pares_3962173/064.jpg` | 752.830 | 2234 × 1685 | `b8bf1d732fc211e988eec0df0d7844f166c79629d978f697b3364795c2b2fc3c` |
 | `raw/pares_3962173/065.jpg` | 252.558 | 1130 × 1685 | `9cba3e82a435693bc9db19d5ce785e8f7fac6851f6e8f80dcb4d98fa03b2ffd7` |
+
+## Fotos de PARES: Archivo Histórico de la Nobleza, FRIAS,C.61,D.106-136
+
+- **Qué es:** Dieciséis cartas cifradas del rey Carlos II al conde de Fuensalida, con su traducción
+- **Ficha:** https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962172 (visor: `/catalogo/show/3962172`; código de imagen
+  `dbCode=36981047`; 69 imágenes).
+- **Derechos:** Ministerio de Cultura, Archivos Estatales. Reutilización permitida citando la fuente: «Ministerio de Cultura. Archivo Histórico de la Nobleza, FRIAS,C.61,D.106-136».
+
+### Archivos descargados (2026-12-29)
+
+- **Permiso:** la persona usuaria autorizó el 2026-12-28 las descargas («Sí, adelante con todo que requiera
+  descargas, vamos avanzando por ahí») y el 2026-12-29 eligió «Buscar más pares» para el sistema de tres cifras.
+- **Cómo:** desde el navegador de la app, con la URL del botón «Guardar imagen» del visor
+  (`/ParesBusquedas20/ViewImage.do?accion=42&txt_descarga=1&dbCode=36981047&txt_id_imagen=<N>&txt_zoom=10&…`), pedida desde la propia
+  página, una imagen cada 2,5 s. No se usó la línea de comandos (PARES la rechaza).
+- Los archivos llegaron a `~/Downloads` como `NNN.jpg` (N = número de imagen del visor) y se movieron sin cambios a
+  `datos/raw/pares_3962172/`, de solo lectura.
+- **Comprobado:** las 69 son JPEG, con 69 huellas distintas; ocupan 26.176.580 bytes; de 980 a 2418 px
+  de ancho y de 1685 a 1685 de alto.
+- Huellas: `resultados/huellas_imagenes_pares_3962172.csv`.
