@@ -1,0 +1,14 @@
+/*
+!/.gitignore
+!/README.md
+!/README.es.md
+!/LICENSE-CC-BY-4.0.md
+!/informe_fuensalida_1688.md
+!/analisis/
+!/resultados/
+!/docs/
+!/datos/
+/datos/*
+!/datos/PROCEDENCIA.md
+__pycache__/
+.DS_Store
