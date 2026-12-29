@@ -109,3 +109,52 @@
 - **Comprobado:** las 69 son JPEG, con 69 huellas distintas; ocupan 26.176.580 bytes; de 980 a 2418 px
   de ancho y de 1685 a 1685 de alto.
 - Huellas: `resultados/huellas_imagenes_pares_3962172.csv`.
+
+## Fotos de PARES: Archivo Histórico de la Nobleza, FRIAS,C.60,D.236-243
+
+- **Qué es:** «Cinco cartas del rey al conde de Fuensalida, referentes a la protección y auxilios que debían darse al duque de Saboya», 29-VII a 7-XII-1690 según el catálogo.
+- **Ficha:** https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3962184 (visor: `/catalogo/show/3962184`; código de
+  imagen `dbCode=36989699`; 28 imágenes).
+- **Derechos:** Ministerio de Cultura, Archivos Estatales. Reutilización permitida citando la fuente: «Ministerio de Cultura. Archivo
+  Histórico de la Nobleza, FRIAS,C.60,D.236-243».
+
+### Archivos descargados (2026-12-29)
+
+- **Permiso:** la persona usuaria lo dio el 2026-12-29 («Sí, descárgalas»; la pregunta decía 25 imágenes, pero la unidad tiene 28 y se
+  bajó entera).
+- **Cómo:** igual que la unidad anterior: desde el navegador de la app, con la URL del botón «Guardar imagen» del visor, una cada 2,5 s.
+  La imagen 10 llegó vacía (0 bytes); se borró ese archivo vacío y se pidió otra vez, sola.
+- Llegaron a `~/Downloads` como `3962184_NNN.jpg` y se movieron sin cambios a `datos/raw/pares_3962184/NNN.jpg`, de solo lectura.
+- **Comprobado:** las 28 son JPEG, con 28 huellas distintas; ocupan 12.842.155 bytes; todas miden 1685 px de alto (de 1045 a 2414 de
+  ancho). Huellas también en `resultados/huellas_imagenes_pares_3962184_v1.csv`.
+
+| Archivo | Bytes | Píxeles | SHA-256 |
+|:---:|:---:|:---:|:---|
+| `raw/pares_3962184/001.jpg` | 408.619 | 1074 × 1685 | `3b384f578b71a824f97e764c23c6e178e1748d39ae55ff292741d84f39091739` |
+| `raw/pares_3962184/002.jpg` | 831.654 | 2073 × 1685 | `a52745bcee9e4ba5a2b4d846cb0616a913a1e25eba0aea4609d2043575e9e75e` |
+| `raw/pares_3962184/003.jpg` | 339.712 | 1233 × 1685 | `080e759009a38bd1939ef2dd8dd0619dbb0deb7cbb46dd0d58e045799cb07e72` |
+| `raw/pares_3962184/004.jpg` | 718.637 | 2403 × 1685 | `2940f6adfacd2ca211b01e0007b698282034a71278657a9b858de630f4184e81` |
+| `raw/pares_3962184/005.jpg` | 283.394 | 1091 × 1685 | `1ecf6b2ecec20c4ae06b28e0088f5c5a49d43042e3d82fcce98811a0df4f2695` |
+| `raw/pares_3962184/006.jpg` | 310.529 | 1065 × 1685 | `8548e8856bcf01f901d8cdf2fa48798ddf7276a9edcefcb91191f4173da55031` |
+| `raw/pares_3962184/007.jpg` | 737.563 | 2190 × 1685 | `637e531839822d7cc81614357272bf3396048bca0bc4d75b4a7b1c3344f8b00f` |
+| `raw/pares_3962184/008.jpg` | 260.057 | 1123 × 1685 | `b8c15f89072f36f0d777326038d3e461b85278fdd2598a0fd056ad012180d0d9` |
+| `raw/pares_3962184/009.jpg` | 278.257 | 1204 × 1685 | `174a91e97eb3840c1455a0cdc48cd84bfb38d4e15c99f22caf27c77ee5f8d444` |
+| `raw/pares_3962184/010.jpg` | 359.732 | 1077 × 1685 | `a89991603bb07dcf1aea22acf7a8a673025ceaddc805665f447eebd3cfb51fcf` |
+| `raw/pares_3962184/011.jpg` | 811.578 | 2398 × 1685 | `e3be841961de303e3d0d15422f68b60b0daabe5c220f27328774a722ce134093` |
+| `raw/pares_3962184/012.jpg` | 302.366 | 1080 × 1685 | `fa3b379b47f31e4257524d235562f89837ec50579b7f76d5a3d2a35d96dd0050` |
+| `raw/pares_3962184/013.jpg` | 372.463 | 1078 × 1685 | `5290aa643030c44c1569593919598ec451a92d7c4e4f768e4a9d657da0bc0cf7` |
+| `raw/pares_3962184/014.jpg` | 920.148 | 2414 × 1685 | `1a4ee3c883f40f3fd22fee09bae4f6ba708617db76eab79ddc29b741b7010f13` |
+| `raw/pares_3962184/015.jpg` | 270.736 | 1073 × 1685 | `725e249a1909a49656ca85178a743240d105bd633f6048f0431b13c9f5acc482` |
+| `raw/pares_3962184/016.jpg` | 295.117 | 1136 × 1685 | `814b27c424938a2596f49a0bd6292f446054fcbf5a69d7daf81057a2bc17b20c` |
+| `raw/pares_3962184/017.jpg` | 332.873 | 1060 × 1685 | `8dc59b20cf88ae6d65f7b66cccf81c645917e821df2c5c4ffdf95804717a8b28` |
+| `raw/pares_3962184/018.jpg` | 800.965 | 2339 × 1685 | `eb57c74cd86412959e8d05b2816c409f77fa8509b75e679f92f7086727481ee1` |
+| `raw/pares_3962184/019.jpg` | 254.556 | 1058 × 1685 | `b0f70eb34003773e29abddd48dd9e8e85232305d24374bbd6ffee4b865c1b64d` |
+| `raw/pares_3962184/020.jpg` | 322.072 | 1065 × 1685 | `f521f8bd6ef6edfc299d2897e72fb1d2677f076b988664d7a444c5139ae8ba4f` |
+| `raw/pares_3962184/021.jpg` | 773.595 | 2332 × 1685 | `5c4dd6a3090d9c03c531dcb1769c65cc828712e5062d21536ce87a432a00182e` |
+| `raw/pares_3962184/022.jpg` | 256.982 | 1045 × 1685 | `06312366dee4680d56caf24b08eb834ffabd4d076c8b91f8da52307a41827b08` |
+| `raw/pares_3962184/023.jpg` | 282.970 | 1056 × 1685 | `78fc6c674b82c2b08596fcaa3c511dab1dbe4823b838451459220a3c1ad19be6` |
+| `raw/pares_3962184/024.jpg` | 727.524 | 2357 × 1685 | `57324f8c46e5f6322edebeb9e8aa73fdb38cb5effa2ea2070d1f94531a891bae` |
+| `raw/pares_3962184/025.jpg` | 268.431 | 1063 × 1685 | `91cc87652d9b9c2f0871c34379e745d86257e5f20d3840e33b6293faecd14a59` |
+| `raw/pares_3962184/026.jpg` | 327.346 | 1068 × 1685 | `bd62cdb766cb199b64b51a39cbf77993a166fedb5fa579d97ec3e564675b454a` |
+| `raw/pares_3962184/027.jpg` | 716.242 | 2041 × 1685 | `13646601d8422de460bac16d0d205f3eb1b55f5937cbca995a6d8e10e1eb1ba0` |
+| `raw/pares_3962184/028.jpg` | 278.037 | 1051 × 1685 | `b742026b00351ea18cd0135dd74b93a3e4dbe20b2627aaed74a23b609c91a360` |

@@ -104,6 +104,8 @@ Nobleza, FRIAS,C.61,D.145 (PARES); recortada y con las marcas añadidas.*
 - Con D.145 y su traducción se cerró una tabla de 101 números. Se selló la predicción y después se aplicó, sin tocarla, a D.142.
 - **No pasó.** La tabla lee el 23 % de D.142 y el resultado no se distingue de 1.000 tablas barajadas.
 - Se buscaron más pares en PARES. La otra unidad cifrada del mismo archivo (D.106-136, de 1688) está toda en el sistema principal.
+  Las cinco cartas del rey de julio a diciembre de 1690 sobre la ayuda al duque de Saboya (FRIAS,C.60,D.236-243, 28 imágenes, mismos
+  meses que la cifra de tres números) están todas en claro: no dan pares nuevos.
 - **Conclusión:** con dos cartas no basta. Hace falta al menos una tercera carta de tres cifras con su traducción.
 
 ## Todas las pruebas en orden

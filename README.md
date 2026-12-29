@@ -105,6 +105,8 @@ FRIAS,C.61,D.145 (PARES); cropped, with the boxes added.*
   to D.142.
 - **It failed.** The table reads 23 % of D.142, and the result cannot be told apart from 1,000 shuffled tables.
 - We looked for more pairs in PARES. The other ciphered unit in the same archive (D.106-136, from 1688) is entirely in the main system.
+  The King's five letters of July to December 1690 on the help for the Duke of Savoy (FRIAS,C.60,D.236-243, 28 images, the same
+  months as the three-figure cipher) are all in clear: they give no new pairs.
 - **Conclusion:** two letters are not enough. At least a third three-digit letter with its translation is needed.
 
 ## All tests in order
