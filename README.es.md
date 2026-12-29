@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1690).**
+**Parte de la serie [Cartas en clave, 1523-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1690).**
 
 > **Estado: resultado negativo. No se ha podido leer el sistema de tres cifras.** Hay dos cartas con su traducción de la época, pero
 > la tabla sacada de una no lee la otra. No hemos encontrado una tercera en PARES. Lo que sí queda: las dos cartas con su traducción,

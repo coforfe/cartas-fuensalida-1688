@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1690](https://github.com/coforfe/cartas-cifradas#carta-1690).**
+**Part of the series [Letters in cipher, 1523-1690](https://github.com/coforfe/cartas-cifradas#carta-1690).**
 
 > **Status: negative result. The three-digit system could not be read.** There are two letters with their contemporary translation, but
 > the table drawn from one does not read the other. We have not found a third one in PARES. What remains: the two letters with their
