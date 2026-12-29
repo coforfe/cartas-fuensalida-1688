@@ -59,7 +59,7 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 </table>
 
 - *Writer:* **[Charles II](https://en.wikipedia.org/wiki/Charles_II_of_Spain)**, from Madrid; countersigned by his secretary, don Alonso Carnero.
-- *Recipient:* the **Count of Fuensalida**, Governor and Captain General of the State of Milan (heading of the letter).
+- *Recipient:* the **[Count of Fuensalida](https://en.wikipedia.org/wiki/Antonio_L%C3%B3pez_de_Ayala_y_Velasco,_Count_of_Fuensalida)**, Governor and Captain General of the State of Milan (heading of the letter).
 - *Mentioned:* **[Prince Eugene](https://en.wikipedia.org/wiki/Prince_Eugene_of_Savoy)** of Savoy, in command of the imperial troops (inferred); the **[Duke of Savoy](https://en.wikipedia.org/wiki/Victor_Amadeus_II_of_Sardinia)**, Victor Amadeus II (inferred from the date).
 
 *Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*

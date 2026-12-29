@@ -59,7 +59,7 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 </table>
 
 - *Escribe:* **[Carlos II](https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a)**, desde Madrid; refrenda su secretario, don Alonso Carnero.
-- *Recibe:* el **conde de Fuensalida**, gobernador y capitán general del Estado de Milán (encabezamiento de la carta).
+- *Recibe:* el **[conde de Fuensalida](https://es.wikipedia.org/wiki/Antonio_de_Velasco_y_Ayala)**, gobernador y capitán general del Estado de Milán (encabezamiento de la carta).
 - *Se menciona a:* el **[príncipe Eugenio](https://es.wikipedia.org/wiki/Eugenio_de_Saboya)** de Saboya, al mando de las tropas imperiales (inferido); el **[duque de Saboya](https://es.wikipedia.org/wiki/V%C3%ADctor_Amadeo_II_de_Saboya)**, Víctor Amadeo II (inferido por la fecha).
 
 *Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
