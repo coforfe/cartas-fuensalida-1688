@@ -2,13 +2,13 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas).**
+**Part of the series [Letters in cipher, 1524-1690](https://github.com/coforfe/cartas-cifradas#carta-1690).**
 
 > **Status: negative result. The three-digit system could not be read.** There are two letters with their contemporary translation, but
 > the table drawn from one does not read the other. We have not found a third one in PARES. What remains: the two letters with their
 > translation, copied blind by two readers, for anyone who wants to carry on.
 
-**Go to:** [What we know](#what-we-know) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-tests-in-order) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it) · [Credits](#credits-and-licences)
+**Go to:** [Context and people](#historical-context-and-people) · [What we know](#what-we-know) · [The key](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-tests-in-order) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it) · [Credits](#credits-and-licences)
 
 ## Executive summary
 
@@ -42,6 +42,53 @@ This is a historical and linguistic study. "Cipher", "key" and "decipher" refer 
 - **Whether there are more letters in this system** in other archives, such as Simancas (NOT VERIFIED).
 
 <!-- cambios -->
+<!-- clave -->
+<!-- contexto -->
+## Historical context and people
+
+**Why it was written.** In 1690 the Nine Years' War pitted Louis XIV against a grand alliance. That year the Duke of Savoy went over to the side of Spain and the Emperor, and the French beat him at Staffarda in August. The Spanish troops of Milan and the imperial troops of Prince Eugene came to Piedmont, and the king writes to his governor on how to march with them.
+
+**What was worrying them.** Commanding together without breaking the alliance. Fuensalida had yielded the right to the imperial troops, and the king tells him it would have been better to keep to the alternation proposed by Prince Eugene, without endangering “the Duke's confidence” or stirring distrust among the imperial troops. The other translated letter deals with the soldiers' bread and the quartering of those troops.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Portrait of Charles II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_II_of_Spain">Charles II</a></b><br>writer</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Charles II](https://en.wikipedia.org/wiki/Charles_II_of_Spain)**, from Madrid; countersigned by his secretary, don Alonso Carnero.
+- *Recipient:* the **Count of Fuensalida**, Governor and Captain General of the State of Milan (heading of the letter).
+- *Mentioned:* **[Prince Eugene](https://en.wikipedia.org/wiki/Prince_Eugene_of_Savoy)** of Savoy, in command of the imperial troops (inferred); the **[Duke of Savoy](https://en.wikipedia.org/wiki/Victor_Amadeus_II_of_Sardinia)**, Victor Amadeus II (inferred from the date).
+
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
+
+- **Charles II:** Juan Carreño de Miranda, 17th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg)
+
+</details>
+
+<!-- /contexto -->
+
+## The key and the cipher system
+
+There is no key: with these data the three-digit system cannot be read. What is known comes from a single letter with its translation
+(D.145 and D.146), and it is inferred:
+
+- One three-digit number per syllable, with several numbers for the frequent syllables.
+- Numbers for whole words: 393 = *imperial*.
+- A number that works as a plural: 190 = *es* (*imperial-es*; *vu-es-tra* = 148 190 12).
+- Numbers that mean nothing: 382, 305 and 4.
+
+The table of 101 numbers taken from D.145 is in `analisis/tabla_tres_cifras_v1.tsv`. Applied unchanged to D.142, it covers 23 % of its
+numbers and does no better than 1,000 shuffled tables (test 1).
+
+<!-- /clave -->
+
 ## Recent changes and conclusions
 
 ### Two letters with translation, and a table that fails the test · 29 December 2026
@@ -100,3 +147,4 @@ python3 -I analisis/prueba_tabla_d142.py . comprobar
 - **Cyphersolver** (Dan Bourdeau and contributors) identified the main system and its K5 key in these same units, and pointed out that the
   three-digit one had been left untouched. This work starts from there.
 - Code: [MIT](LICENSE). Texts, tables and results: [CC BY 4.0](LICENSE-CC-BY-4.0.md).
+- **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).

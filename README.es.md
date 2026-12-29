@@ -2,13 +2,13 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).**
+**Parte de la serie [Cartas en clave, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1690).**
 
 > **Estado: resultado negativo. No se ha podido leer el sistema de tres cifras.** Hay dos cartas con su traducción de la época, pero
 > la tabla sacada de una no lee la otra. No hemos encontrado una tercera en PARES. Lo que sí queda: las dos cartas con su traducción,
 > copiadas a ciegas por dos lectores, para quien quiera seguir.
 
-**Ir a:** [Lo que sabemos](#lo-que-sabemos) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo) · [Créditos](#créditos-y-licencias)
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Lo que sabemos](#lo-que-sabemos) · [La clave](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo) · [Créditos](#créditos-y-licencias)
 
 ## Resumen ejecutivo
 
@@ -42,6 +42,53 @@ Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifra
 - **Si hay más cartas de este sistema** en otros archivos, como Simancas (NO VERIFICADO).
 
 <!-- cambios -->
+<!-- clave -->
+<!-- contexto -->
+## Contexto histórico y personajes
+
+**Por qué se escribió.** En 1690 la guerra de los Nueve Años enfrentaba a Luis XIV con una gran alianza. Ese año el duque de Saboya se pasó al lado de España y del Emperador, y los franceses le derrotaron en Staffarda en agosto. Las tropas españolas de Milán y las imperiales del príncipe Eugenio acudieron al Piamonte, y el rey escribe a su gobernador sobre cómo marchar con ellas.
+
+**Qué preocupaba.** Mandar juntos sin romper la alianza. Fuensalida había cedido la derecha a los imperiales, y el rey le dice que habría sido mejor quedarse en la alternativa que propuso el príncipe Eugenio, sin poner en riesgo «la confianza de el Duque» ni mover desconfianza en las tropas imperiales. La otra carta traducida trata del pan de munición y del alojamiento de esas tropas.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg"><img src="docs/img/retratos/1675_carlos_ii.jpg" width="110" alt="Retrato de Carlos II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a">Carlos II</a></b><br>escribe</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Carlos II](https://es.wikipedia.org/wiki/Carlos_II_de_Espa%C3%B1a)**, desde Madrid; refrenda su secretario, don Alonso Carnero.
+- *Recibe:* el **conde de Fuensalida**, gobernador y capitán general del Estado de Milán (encabezamiento de la carta).
+- *Se menciona a:* el **[príncipe Eugenio](https://es.wikipedia.org/wiki/Eugenio_de_Saboya)** de Saboya, al mando de las tropas imperiales (inferido); el **[duque de Saboya](https://es.wikipedia.org/wiki/V%C3%ADctor_Amadeo_II_de_Saboya)**, Víctor Amadeo II (inferido por la fecha).
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **Carlos II:** Juan Carreño de Miranda, siglo XVII. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rey_Carlos_II.jpg)
+
+</details>
+
+<!-- /contexto -->
+
+## La clave y el sistema de cifrado
+
+No hay clave: con estos datos el sistema de tres cifras no se puede leer. Lo que se sabe sale de una sola carta con su traducción
+(D.145 y D.146), y es inferido:
+
+- Un número de tres cifras por sílaba, con varios números para las sílabas frecuentes.
+- Números para palabras enteras: 393 = *imperial*.
+- Un número que hace de plural: 190 = *es* (*imperial-es*; *vu-es-tra* = 148 190 12).
+- Números que no valen nada: 382, 305 y 4.
+
+La tabla de 101 números sacada de D.145 está en `analisis/tabla_tres_cifras_v1.tsv`. Aplicada sin cambios a D.142, cubre el 23 % de sus
+números y no lo hace mejor que 1.000 tablas barajadas (prueba 1).
+
+<!-- /clave -->
+
 ## Cambios recientes y conclusiones
 
 ### Dos cartas con traducción y una tabla que no pasa la prueba · 29 de diciembre de 2026
@@ -99,3 +146,4 @@ python3 -I analisis/prueba_tabla_d142.py . comprobar
 - **Cyphersolver** (Dan Bourdeau y colaboradores) identificó el sistema principal y su clave K5 en estas mismas unidades, y señaló que el
   de tres cifras quedaba sin tratar. Este trabajo parte de ahí.
 - Código: [MIT](LICENSE). Textos, tablas y resultados: [CC BY 4.0](LICENSE-CC-BY-4.0.md).
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).
